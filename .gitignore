@@ -1,0 +1,33 @@
+# Python cache and build artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.build/
+build/
+dist/
+.ipynb_checkpoints/
+.DS_Store
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# IDE/editor
+.vscode/
+.idea/
+
+# Results and models
+results/
+models/
+
+# Large raw dataset (keep labelled data tracked)
+Original Reddit Data/raw data/**
+!Original Reddit Data/Labelled Data/**
+
+# Logs and temp
+*.log
+*.tmp
+*.cache/
